@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../ConsoleApp2/ConsoleApp2.csproj" />
+  <Project Path="../task 1/task 1.csproj" />
+  <Project Path="oba.csproj" />
+</Solution>
